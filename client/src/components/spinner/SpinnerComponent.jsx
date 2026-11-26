@@ -1,7 +1,7 @@
 import React from 'react';
 import { ClipLoader } from 'react-spinners';
 
-const SpinnerComponent = ({ color = 'black', size = 80, customCss = {}, ariaLabel = 'Loading Spinner' }) => {
+const SpinnerComponent = ({ color = 'var(--text-base)', size = 80, customCss = {}, ariaLabel = 'Loading Spinner' }) => {
   
   const defaultOverride = {
     display: "block",

@@ -1,0 +1,230 @@
+/*
+  Design tokens. Every themed color in the app is defined here.
+  Light values match the original hardcoded colors. Dark values are sage-tinted
+  neutrals derived from the brand green (#708D81), checked for WCAG AA contrast.
+*/
+
+:root {
+  color-scheme: light;
+
+  /* Pages and surfaces */
+  --bg-page: #f2f2f2;
+  --bg-page-warm: #f5f4f0;
+  --bg-page-plain: #ffffff;
+  --surface: #ffffff;
+  --surface-nav: #f2f2f2;
+  --surface-overlay: #ffffff;
+  --surface-tint: #f8faf9;
+  --surface-warm: #f5f4f0;
+  --surface-hover: #f5f4f0;
+  --surface-rec: #fcfcfc;
+  --band-from: #f9f9f9;
+  --band-to: #f0f0f0;
+  --panel-frost: rgba(255, 255, 255, 0.7);
+  --scrim: rgba(0, 0, 0, 0.2);
+
+  /* Text */
+  --text-base: #000000;
+  --text-strong: #0d0d0d;
+  --text-heading: #1a1a1a;
+  --text-value: #222222;
+  --text-body: #333333;
+  --text-body-soft: #444444;
+  --text-secondary: #555555;
+  --text-secondary-soft: #666666;
+  --text-muted: #7a7a7a;
+  --text-subtle: #808080;
+  --text-icon: #888888;
+  --text-label: #999999;
+  --text-faint: #aaaaaa;
+  --text-placeholder: #bbbbbb;
+
+  /* Brand: --accent is for text, icons and lines; --accent-fill sits behind white text */
+  --accent: #708d81;
+  --accent-strong: #4f6b60;
+  --accent-fill: #708d81;
+  --accent-fill-hover: #4f6b60;
+  --accent-fill-fade: #708d81c7;
+  --accent-tint: #f0f5f3;
+  --accent-tint-alpha: rgba(112, 141, 129, 0.15);
+  --accent-border: rgba(112, 141, 129, 0.15);
+  --accent-border-soft: rgba(112, 141, 129, 0.12);
+  --accent-border-strong: rgba(112, 141, 129, 0.2);
+  --focus-ring: rgba(112, 141, 129, 0.15);
+  --focus-ring-soft: rgba(112, 141, 129, 0.1);
+  --scrollbar: rgba(112, 141, 129, 0.2);
+  --scrollbar-thumb: rgba(112, 141, 129, 0.3);
+  --nav-underline: #a6a6a6;
+
+  /* Borders */
+  --border-menu: #dddddd;
+  --border-modal: #eeeeee;
+  --border-soft: #f0f0f0;
+  --border-faint: #f5f5f5;
+  --border-divider: #d3d3d3;
+  --cover-border: #ffffff;
+
+  /* Form controls and buttons */
+  --input-bg: #ffffff;
+  --input-bg-soft: #fafafa;
+  --input-border: #e5e5e5;
+  --input-border-strong: #d3d3d3;
+  --input-border-accent: rgba(112, 141, 129, 0.15);
+  --option-bg: #f9f9f9;
+  --option-bg-hover: #e6e6e6;
+  --option-border: #cccccc;
+  --option-border-hover: #b0b0b0;
+  --neutral-fill: #eeeeee;
+  --dark-fill: #333333;
+
+  /* Feedback */
+  --danger: #ff0000;
+  --danger-strong: #aa0000;
+  --star: #ffa500;
+  --star-warm: #f5a623;
+  --star-filled: #ca6d1b;
+  --star-empty: #a8a8a8;
+  --star-empty-soft: #cccccc;
+  --star-empty-filter: #000000;
+  --badge-amber: #b07d00;
+  --badge-amber-bg: rgba(255, 180, 50, 0.15);
+  --badge-blue: #3a4faa;
+  --badge-blue-bg: rgba(100, 120, 200, 0.12);
+
+  /* Media, shadows and skeletons */
+  --img-placeholder: #e5e5e5;
+  --img-placeholder-warm: #e8e4dc;
+  --skeleton: #e0e0e0;
+  --skeleton-shine: rgba(255, 255, 255, 0.5);
+  --shadow-nav: rgba(0, 0, 0, 0.15);
+  --shadow-card: rgba(99, 99, 99, 0.2);
+  --shadow-card-hover: rgba(99, 99, 99, 0.25);
+  --about-blob: url("/images/blob-haikei(10).svg");
+  --logo-filter: none;
+
+  /* Theme switch */
+  --toggle-track: #dbe4e0;
+  --toggle-thumb: #ffffff;
+  --toggle-icon: #4f6b60;
+
+  /* Home hero, profile hero and footer */
+  --hero-overlay: rgba(112, 141, 129, 0.8);
+  --hero-cta-bg: #000000;
+  --hero-cta-bg-hover: #333333;
+  --hero-cta-text: #f2f2f2;
+  --hero-from: #4f6b60;
+  --hero-mid: #708d81;
+  --hero-to: #a8c4b8;
+  --footer-bg: #2e2e2e;
+  --footer-text: #cccccc;
+  --footer-muted: #888888;
+  --footer-faint: #555555;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-page: #121815;
+  --bg-page-warm: #121815;
+  --bg-page-plain: #121815;
+  --surface: #1a211e;
+  --surface-nav: #1a211e;
+  --surface-overlay: #232c28;
+  --surface-tint: #1a211e;
+  --surface-warm: #232c28;
+  --surface-hover: #2b3631;
+  --surface-rec: #232c28;
+  --band-from: #161d1a;
+  --band-to: #1a211e;
+  --panel-frost: rgba(18, 24, 21, 0.88);
+  --scrim: rgba(0, 0, 0, 0.6);
+
+  --text-base: #e8ede9;
+  --text-strong: #e8ede9;
+  --text-heading: #e8ede9;
+  --text-value: #e8ede9;
+  --text-body: #b9c4be;
+  --text-body-soft: #b9c4be;
+  --text-secondary: #b9c4be;
+  --text-secondary-soft: #b9c4be;
+  --text-muted: #93a19a;
+  --text-subtle: #93a19a;
+  --text-icon: #93a19a;
+  --text-label: #93a19a;
+  --text-faint: #93a19a;
+  --text-placeholder: #93a19a;
+
+  --accent: #9dbdaf;
+  --accent-strong: #9dbdaf;
+  --accent-fill: #56756a;
+  --accent-fill-hover: #4f6b60;
+  --accent-fill-fade: #4f6b60;
+  --accent-tint: #26352e;
+  --accent-tint-alpha: rgba(157, 189, 175, 0.16);
+  --accent-border: #33403a;
+  --accent-border-soft: #33403a;
+  --accent-border-strong: #33403a;
+  --focus-ring: rgba(157, 189, 175, 0.3);
+  --focus-ring-soft: rgba(157, 189, 175, 0.3);
+  --scrollbar: rgba(157, 189, 175, 0.3);
+  --scrollbar-thumb: rgba(157, 189, 175, 0.3);
+  --nav-underline: #9dbdaf;
+
+  --border-menu: #33403a;
+  --border-modal: #3d4b44;
+  --border-soft: #33403a;
+  --border-faint: #33403a;
+  --border-divider: #33403a;
+  --cover-border: #33403a;
+
+  --input-bg: #232c28;
+  --input-bg-soft: #232c28;
+  --input-border: #66776f;
+  --input-border-strong: #66776f;
+  --input-border-accent: #66776f;
+  --option-bg: #2b3631;
+  --option-bg-hover: #36433d;
+  --option-border: #66776f;
+  --option-border-hover: #93a19a;
+  --neutral-fill: #33403a;
+  --dark-fill: #56756a;
+
+  --danger: #f08a80;
+  --danger-strong: #f08a80;
+  --star: #f5a623;
+  --star-warm: #f5a623;
+  --star-filled: #e08a3c;
+  --star-empty: #55655d;
+  --star-empty-soft: #55655d;
+  --star-empty-filter: #55655d;
+  --badge-amber: #e9bf5a;
+  --badge-amber-bg: rgba(233, 191, 90, 0.16);
+  --badge-blue: #a9b8f5;
+  --badge-blue-bg: rgba(169, 184, 245, 0.16);
+
+  --img-placeholder: #2b3631;
+  --img-placeholder-warm: #2b3631;
+  --skeleton: #232c28;
+  --skeleton-shine: rgba(255, 255, 255, 0.07);
+  --shadow-nav: rgba(157, 189, 175, 0.18);
+  --shadow-card: rgba(0, 0, 0, 0.45);
+  --shadow-card-hover: rgba(0, 0, 0, 0.6);
+  --about-blob: url("/images/blob-dark.svg");
+  --logo-filter: invert(1);
+
+  --toggle-track: #35493f;
+  --toggle-thumb: #9dbdaf;
+  --toggle-icon: #121815;
+
+  --hero-overlay: rgba(32, 46, 40, 0.84);
+  --hero-cta-bg: #9dbdaf;
+  --hero-cta-bg-hover: #b7d1c5;
+  --hero-cta-text: #121815;
+  --hero-from: #1f2b26;
+  --hero-mid: #35493f;
+  --hero-to: #4f6b60;
+  --footer-bg: #0c100e;
+  --footer-text: #b9c4be;
+  --footer-muted: #93a19a;
+  --footer-faint: #93a19a;
+}

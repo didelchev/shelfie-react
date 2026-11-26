@@ -18,7 +18,7 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background-color: #F2F2F2 ;
+    background-color: var(--bg-page) ;
     /* outline: 1px solid black;x */
 }
 
@@ -46,19 +46,21 @@
 .register-form > input {
     margin-bottom: 1.6em;
     padding: 0.5em;
-    border: 1px solid lightgray;
+    border: 1px solid var(--input-border-strong);
+    background-color: var(--input-bg);
+    color: var(--text-base);
     border-radius: 0.4em;
     background-clip: padding-box;
     outline: none;
     transition: border 0.3s, box-shadow 0.3s;
 }
 .register-form > input:focus{
-  box-shadow: 0 0 0 2px #708D81;
+  box-shadow: 0 0 0 2px var(--accent);
 }
 
 .register-form button{
     border: none;
-    background-color: #708D81;
+    background-color: var(--accent-fill);
     color: white;
     padding: 0.7em 0;
     font-size: 1.2em;
@@ -66,7 +68,7 @@
     cursor: pointer;
 }
 .register-form button:hover{
-  background-color: #708d81c7;
+  background-color: var(--accent-fill-fade);
   cursor: pointer;
 }
 
@@ -118,11 +120,11 @@
   margin-top: 1em;
   text-align: center;
   font-style: italic;
-  color: grey;
+  color: var(--text-subtle);
 }
 
 .register-form .registered a {
-  color: black;
+  color: var(--text-base);
   }
 
 
@@ -131,7 +133,7 @@
   align-items: center;
   text-align: center;
   margin: 0.8em 0;
-  color: grey;
+  color: var(--text-subtle);
   font-style: italic;
   font-size: 0.95em;
 }
@@ -140,7 +142,7 @@
 .demo-divider::after {
   content: '';
   flex: 1;
-  border-bottom: 1px solid lightgray;
+  border-bottom: 1px solid var(--border-divider);
 }
 
 .demo-divider span {
@@ -148,9 +150,9 @@
 }
 
 .demo-btn {
-  border: 2px solid #708D81 !important;
+  border: 2px solid var(--accent) !important;
   background-color: transparent !important;
-  color: #708D81 !important;
+  color: var(--accent) !important;
   padding: 0.7em 0;
   font-size: 1.2em;
   border-radius: 0.5em;
@@ -160,7 +162,7 @@
 }
 
 .demo-btn:hover {
-  background-color: #708D81 !important;
+  background-color: var(--accent-fill) !important;
   color: white !important;
 }
 
@@ -187,7 +189,7 @@
   .left-section {
     position: relative;
     z-index: 2;
-    background-color: rgba(255, 255, 255, 0.7);
+    background-color: var(--panel-frost);
     backdrop-filter: blur(5px);
     -webkit-backdrop-filter: blur(5px); /* Safari */
     margin: auto;

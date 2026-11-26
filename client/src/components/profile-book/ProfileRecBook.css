@@ -5,7 +5,7 @@
     gap: 1em;
     padding: 0.5em;
     border-radius: 8px;
-    background-color: #fcfcfc;
+    background-color: var(--surface-rec);
     box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
     transition: all 0.2s ease-in-out;
     transform: none; 
@@ -40,7 +40,7 @@
 .profile-end-section .recommended-books .book-info-rec h5{
     font-size: 1em; 
     font-weight: 600;
-    color: #444;
+    color: var(--text-body-soft);
     margin: 0;
     overflow: hidden;
     white-space: nowrap;
@@ -49,7 +49,7 @@
 
 .profile-end-section .recommended-books .book-info-rec h6{
     font-size: 0.9em; 
-    color: grey;
+    color: var(--text-subtle);
     font-style: italic;
     margin: 0;
     overflow: hidden;
@@ -62,10 +62,10 @@
     justify-content: flex-start;
     gap: 0.3em;
     align-items: center;
-    color: rgb(87, 87, 87);
+    color: var(--text-secondary);
     font-size: 0.9em;
 }
 
 .profile-end-section .recommended-books .book-rating .checked {
-  color: orange;
+  color: var(--star);
 }

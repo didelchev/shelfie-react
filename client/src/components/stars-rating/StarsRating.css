@@ -12,10 +12,10 @@ input[type = 'radio']{
   cursor: pointer;
   font-size: 2em;
   transition: color 0.2s;
-  color: rgb(168, 168, 168);
+  color: var(--star-empty);
   margin-bottom: 0.4em;
 }
 
 .star.filled {
-  color: rgb(202, 109, 27);
+  color: var(--star-filled);
 }

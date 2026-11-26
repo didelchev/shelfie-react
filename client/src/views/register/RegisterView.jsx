@@ -116,7 +116,7 @@ const RegisterView = () => {
             disabled={isDemoLoading}
           >
             {isDemoLoading ? (
-              <SpinnerComponent size={25} color="#708D81" />
+              <SpinnerComponent size={25} color="var(--accent)" />
             ) : (
               <>Try Demo Account</>
             )}
@@ -125,8 +125,8 @@ const RegisterView = () => {
           {error && (
             <div
               style={{
-                color: "red",
-                border: "1px solid red",
+                color: "var(--danger)",
+                border: "1px solid var(--danger)",
                 padding: "10px",
                 marginTop: "10px",
                 textAlign: "center",

@@ -16,21 +16,21 @@ function PageNotFound() {
 
   const statusStyle = {
     fontSize: '6rem', 
-    color: "#333",
+    color: "var(--text-body)",
     marginBottom: '0.5rem',
   };
 
   const messageStyle = {
     fontSize: '1.5rem',
     marginBottom: '1.5rem',
-    color: '#333',
+    color: 'var(--text-body)',
   };
 
   const linkStyle = {
     fontSize: '1.1rem',
-    color: 'black', // A common link/primary color
+    color: 'var(--text-base)', // A common link/primary color
     textDecoration: 'none',
-    border: '1px solid #333',
+    border: '1px solid var(--text-body)',
     padding: '10px 20px',
     borderRadius: '5px',
       };

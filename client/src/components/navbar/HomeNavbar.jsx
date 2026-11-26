@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import './HomeNavbar.css'
 import logo from '../../../public/images/logo.png'
 import BurgerComponent from '../burger/BurgerComponent'
+import ThemeToggle from '../theme-toggle/ThemeToggle'
 
 const HomeNavbar = () => {
 
@@ -14,10 +15,13 @@ const HomeNavbar = () => {
           <img src={logo} alt="logo" className='home-logo-img' />
           <a className="home-logo" href="/"></a>
         </div>
-        <BurgerComponent />
-        <ul className="home-guest home-nav-links">
-          <li><Link to="/catalog" className='home-link'>Browse Books</Link></li>
-        </ul>
+        <div className="home-nav-actions">
+          <ul className="home-guest home-nav-links">
+            <li><Link to="/catalog" className='home-link'>Browse Books</Link></li>
+          </ul>
+          <ThemeToggle />
+          <BurgerComponent />
+        </div>
       </nav>
     </header>
   )

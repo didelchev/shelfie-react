@@ -17,7 +17,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background-color: rgba(112, 141, 129, 0.8);
+  background-color: var(--hero-overlay);
   z-index: 0;
   pointer-events: none;
 }
@@ -60,8 +60,8 @@
 
 .action-buttons > a:first-child{
   border: none;
-  background-color: black;
-  color: #f2f2f2;
+  background-color: var(--hero-cta-bg);
+  color: var(--hero-cta-text);
   padding: 1em 2em;
   border-radius: 1em;
   font-size: 1.1em;
@@ -70,7 +70,7 @@
 }
 
 .action-buttons > a:first-child:hover {
-  background-color: #333;
+  background-color: var(--hero-cta-bg-hover);
 }
 
 .action-buttons > a:last-child{
@@ -108,15 +108,15 @@
   align-items: flex-start;
   text-align: left;
   padding: 2.5em;
-  background-color: #ffffff;
+  background-color: var(--surface);
   border-radius: 1em;
-  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  box-shadow: var(--shadow-card) 0px 2px 8px 0px;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .feature-card:hover {
   transform: translateY(-6px);
-  box-shadow: rgba(99, 99, 99, 0.25) 0px 8px 24px 0px;
+  box-shadow: var(--shadow-card-hover) 0px 8px 24px 0px;
 }
 
 .card-icon-wrapper {
@@ -125,7 +125,7 @@
   justify-content: center;
   width: 60px;
   height: 60px;
-  background-color: #708d81;
+  background-color: var(--accent-fill);
   border-radius: 50%;
   margin-bottom: 1.5em;
 }
@@ -144,7 +144,7 @@
 .feature-card p {
   font-size: 1em;
   line-height: 1.6;
-  color: #555;
+  color: var(--text-secondary);
 }
 
 /* DISCOVER BOOKS */
@@ -176,7 +176,7 @@
 }
 
 .discover-books .discover-image img {
-  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  box-shadow: var(--shadow-card) 0px 2px 8px 0px;
   border-radius: 0.3em;
   max-width: 100%;
   height: auto;
@@ -234,7 +234,7 @@
   margin-top: 4em;
   padding: 3em 12em;
   gap: 5em;
-  background-image: url("/images/blob-haikei(10).svg");
+  background-image: var(--about-blob);
   background-position: center;
   background-size: cover;
 }
@@ -267,14 +267,14 @@
 }
 
 .about-app-container .about-description .action-buttons a {
-  background-color: #708d81;
+  background-color: var(--accent-fill);
   color: #fff;
   text-decoration: none;
   transition: background-color 0.2s ease;
 }
 
 .about-app-container .about-description .action-buttons a:hover {
-  background-color: #4f6b60;
+  background-color: var(--accent-fill-hover);
 }
 
 /* TESTIMONIALS */
@@ -293,24 +293,32 @@
 
 .testimonials-grid-container .testimonial-item {
   display: flex;
-  background-color: white;
+  background-color: var(--surface);
   flex-direction: column;
   justify-content: space-evenly;
   font-style: italic;
   padding: 2em;
   width: 100%;
   border-radius: 0.4em;
-  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  box-shadow: var(--shadow-card) 0px 2px 8px 0px;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .testimonials-grid-container .testimonial-item:hover {
   transform: translateY(-4px);
-  box-shadow: rgba(99, 99, 99, 0.25) 0px 8px 24px 0px;
+  box-shadow: var(--shadow-card-hover) 0px 8px 24px 0px;
+}
+
+.testimonials-grid-container .testimonial-star {
+  color: var(--star-filled);
+}
+
+.testimonials-grid-container .testimonial-star.empty {
+  color: var(--star-empty-soft);
 }
 
 .testimonials-grid-container .testimonial-item .checked {
-  color: orange;
+  color: var(--star);
 }
 
 .testimonials-grid-container .testimonial-item .testimonial-author {
@@ -326,7 +334,7 @@
   font-size: 4em;
   content: "\f10e";
   position: absolute;
-  color: grey;
+  color: var(--text-subtle);
   bottom: 0.3em;
   opacity: 0.2;
   right: 0.2em;
@@ -346,7 +354,7 @@
 
 .popular-books {
   margin-top: 4em;
-  background: linear-gradient(to right, #f9f9f9, #f0f0f0);
+  background: linear-gradient(to right, var(--band-from), var(--band-to));
   padding: 40px 20px;
 }
 
@@ -365,7 +373,7 @@
   align-items: center;
   text-align: center;
   margin: 0 auto;
-  color: #708d81;
+  color: var(--accent);
   font-weight: bold;
   text-transform: uppercase;
   font-size: 1.8em;
@@ -375,7 +383,7 @@
 .divider::after {
   content: "";
   flex: 1;
-  border-bottom: 2px solid #708d81;
+  border-bottom: 2px solid var(--accent);
   margin: 0 1em;
 }
 
@@ -405,13 +413,13 @@
 }
 
 .popular-books-grid .book .checked {
-  color: orange;
+  color: var(--star);
 }
 
 .popular-books-grid .book p {
   font-size: 1em;
   padding: 0;
-  color: #555;
+  color: var(--text-secondary);
 }
 
 /* RESPONSIVE */
@@ -602,7 +610,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background-color: rgba(112, 141, 129, 0.8);
+    background-color: var(--hero-overlay);
     z-index: 0;
     pointer-events: none;
   }
@@ -729,7 +737,7 @@
   .popular-books-grid img {
     max-width: 120px;
     height: auto;
-    border: 0.2em solid white;
+    border: 0.2em solid var(--cover-border);
   }
 
   .testimonials-grid-container .testimonial-item {

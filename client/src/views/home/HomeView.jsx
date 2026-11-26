@@ -199,11 +199,11 @@ const HomePage = () => {
             <div className="testimonials-grid-container">
               <div className="testimonial-item">
                 <div className="star-wrapper">
-                  <FontAwesomeIcon icon={faStar} color="#ca6d1b" />
-                  <FontAwesomeIcon icon={faStar} color="#ca6d1b" />
-                  <FontAwesomeIcon icon={faStar} color="#ca6d1b" />
-                  <FontAwesomeIcon icon={faStar} color="#ca6d1b" />
-                  <FontAwesomeIcon icon={faStar} color="#ccc" />
+                  <FontAwesomeIcon icon={faStar} className="testimonial-star" />
+                  <FontAwesomeIcon icon={faStar} className="testimonial-star" />
+                  <FontAwesomeIcon icon={faStar} className="testimonial-star" />
+                  <FontAwesomeIcon icon={faStar} className="testimonial-star" />
+                  <FontAwesomeIcon icon={faStar} className="testimonial-star empty" />
                 </div>
                 <blockquote className="testimonial-quote">
                   "I've bounced between spreadsheets, notes apps, and other
@@ -219,11 +219,11 @@ const HomePage = () => {
 
               <div className="testimonial-item">
                 <div className="star-wrapper">
-                  <FontAwesomeIcon icon={faStar} color="#ca6d1b" />
-                  <FontAwesomeIcon icon={faStar} color="#ca6d1b" />
-                  <FontAwesomeIcon icon={faStar} color="#ca6d1b" />
-                  <FontAwesomeIcon icon={faStar} color="#ca6d1b" />
-                  <FontAwesomeIcon icon={faStar} color="#ccc" />
+                  <FontAwesomeIcon icon={faStar} className="testimonial-star" />
+                  <FontAwesomeIcon icon={faStar} className="testimonial-star" />
+                  <FontAwesomeIcon icon={faStar} className="testimonial-star" />
+                  <FontAwesomeIcon icon={faStar} className="testimonial-star" />
+                  <FontAwesomeIcon icon={faStar} className="testimonial-star empty" />
                 </div>
                 <blockquote className="testimonial-quote">
                   "Shelfie has brought a quiet joy back into my reading life. I
@@ -239,11 +239,11 @@ const HomePage = () => {
 
               <div className="testimonial-item">
                 <div className="star-wrapper">
-                  <FontAwesomeIcon icon={faStar} color="#ca6d1b" />
-                  <FontAwesomeIcon icon={faStar} color="#ca6d1b" />
-                  <FontAwesomeIcon icon={faStar} color="#ca6d1b" />
-                  <FontAwesomeIcon icon={faStar} color="#ca6d1b" />
-                  <FontAwesomeIcon icon={faStar} color="#ca6d1b" />
+                  <FontAwesomeIcon icon={faStar} className="testimonial-star" />
+                  <FontAwesomeIcon icon={faStar} className="testimonial-star" />
+                  <FontAwesomeIcon icon={faStar} className="testimonial-star" />
+                  <FontAwesomeIcon icon={faStar} className="testimonial-star" />
+                  <FontAwesomeIcon icon={faStar} className="testimonial-star" />
                 </div>
                 <blockquote className="testimonial-quote">
                   "What I love most about Shelfie is how it respects the way

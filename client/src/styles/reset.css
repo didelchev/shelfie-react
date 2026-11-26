@@ -17,7 +17,8 @@ html {
 
 body {
   min-height: 100vh;
-  background-color: #F2F2F2;
+  background-color: var(--bg-page);
+  color: var(--text-base);
   /* background-color: #EAD8C0; */
 
 }

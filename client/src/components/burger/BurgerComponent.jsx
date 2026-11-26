@@ -22,7 +22,7 @@ const BurgerComponent = ({ color="#f2f2f2" }) => {
           toggled={isOpen} 
           toggle={setOpen} 
           size={24}       
-          color={ isOpen ? "#333" : color }    
+          color={ isOpen ? "var(--text-body)" : color }    
           direction="left"
           duration={0.8}  
         />

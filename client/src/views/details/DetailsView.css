@@ -1,6 +1,6 @@
 /* PAGE */
 .details-page {
-  background: #ffffff;
+  background: var(--bg-page-plain);
   min-height: 100vh;
   padding-top: 65px;
 }
@@ -42,7 +42,7 @@
 .details-info h1 {
   font-size: 2.4em;
   font-weight: 700;
-  color: #1a1a1a;
+  color: var(--text-heading);
   margin: 0 0 0.2em;
   line-height: 1.2;
 }
@@ -50,7 +50,7 @@
 .details-info h3 {
   font-size: 1.1em;
   font-weight: 400;
-  color: #708D81;
+  color: var(--accent);
   margin: 0 0 1.2em;
 }
 
@@ -63,8 +63,8 @@
 }
 
 .genre-tag {
-  background: #f0f5f3;
-  color: #4f6b60;
+  background: var(--accent-tint);
+  color: var(--accent-strong);
   border-radius: 50px;
   padding: 0.25em 0.85em;
   font-size: 0.78em;
@@ -75,7 +75,7 @@
 .details-description {
   font-size: 0.97em;
   line-height: 1.85;
-  color: #444;
+  color: var(--text-body-soft);
   margin-bottom: 2em;
 }
 
@@ -85,8 +85,8 @@
   flex-wrap: wrap;
   gap: 0.5em 2em;
   padding: 1.2em 0;
-  border-top: 1px solid #f0f0f0;
-  border-bottom: 1px solid #f0f0f0;
+  border-top: 1px solid var(--border-soft);
+  border-bottom: 1px solid var(--border-soft);
   margin-bottom: 1.8em;
 }
 
@@ -101,12 +101,12 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #999;
+  color: var(--text-label);
 }
 
 .fact-value {
   font-size: 0.9em;
-  color: #222;
+  color: var(--text-value);
   font-weight: 500;
 }
 
@@ -123,13 +123,13 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #999;
+  color: var(--text-label);
 }
 
 /* DIVIDER */
 .details-divider {
   border: none;
-  border-top: 1px solid #f0f0f0;
+  border-top: 1px solid var(--border-soft);
   max-width: 1000px;
   margin: 0 auto;
 }
@@ -149,7 +149,7 @@
 .details-reviews h3 {
   font-size: 1.2em;
   font-weight: 600;
-  color: #1a1a1a;
+  color: var(--text-heading);
   margin: 0 0 1.2em;
 }
 
@@ -161,7 +161,7 @@
 }
 
 .add-review-form .review-input {
-  border: 1.5px solid #e5e5e5;
+  border: 1.5px solid var(--input-border);
   border-radius: 10px;
   font-size: 0.92em;
   padding: 0.85em 1em;
@@ -170,22 +170,22 @@
   resize: none;
   outline: none;
   transition: border-color 0.2s, box-shadow 0.2s;
-  background: #fafafa;
+  background: var(--input-bg-soft);
   box-sizing: border-box;
   font-family: inherit;
-  color: #333;
+  color: var(--text-body);
 }
 
 .add-review-form .review-input:focus {
-  border-color: #708D81;
-  box-shadow: 0 0 0 3px rgba(112,141,129,0.1);
-  background: #fff;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--focus-ring-soft);
+  background: var(--input-bg);
 }
 
 .add-review-form .review-btn {
   align-self: flex-start;
   border: none;
-  background: #708D81;
+  background: var(--accent-fill);
   color: #fff;
   padding: 0.6em 1.6em;
   border-radius: 50px;
@@ -197,11 +197,11 @@
 }
 
 .add-review-form .review-btn:hover {
-  background: #4f6b60;
+  background: var(--accent-fill-hover);
 }
 
 .no-reviews-msg {
-  color: #aaa;
+  color: var(--text-faint);
   font-size: 0.88em;
   font-style: italic;
 }
@@ -211,7 +211,7 @@
   display: flex;
   gap: 1em;
   padding: 1.1em 0;
-  border-bottom: 1px solid #f5f5f5;
+  border-bottom: 1px solid var(--border-faint);
 }
 
 .review-template:last-child {
@@ -235,23 +235,23 @@
 .review-template .user-email {
   font-size: 0.85em;
   font-weight: 600;
-  color: #333;
+  color: var(--text-body);
   margin: 0;
 }
 
 .review-template .review-content p {
   font-size: 0.9em;
-  color: #666;
+  color: var(--text-secondary-soft);
   margin: 0;
   line-height: 1.6;
 }
 
 /* Community ratings sidebar */
 .community-ratings-sidebar {
-  background: #f8faf9;
+  background: var(--surface-tint);
   border-radius: 14px;
   padding: 1.5em;
-  border: 1px solid rgba(112,141,129,0.12);
+  border: 1px solid var(--accent-border-soft);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -264,20 +264,20 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #999;
+  color: var(--text-label);
   margin: 0 0 0.5em;
 }
 
 .community-score-number {
   font-size: 3.5em;
   font-weight: 700;
-  color: #1a1a1a;
+  color: var(--text-heading);
   line-height: 1;
 }
 
 .community-score-count {
   font-size: 0.8em;
-  color: #aaa;
+  color: var(--text-faint);
   margin-top: 0.3em;
 }
 

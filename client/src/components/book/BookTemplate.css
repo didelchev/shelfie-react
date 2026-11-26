@@ -21,8 +21,8 @@
   overflow: hidden;
   border-radius: 8px;
   aspect-ratio: 2 / 3;
-  background: #e5e5e5;
-  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  background: var(--img-placeholder);
+  box-shadow: var(--shadow-card) 0px 2px 8px 0px;
   transition: box-shadow 0.25s ease, transform 0.25s ease;
 }
 
@@ -33,13 +33,13 @@
   border-radius: 8px;
   display: block;
   aspect-ratio: 2 / 3;
-  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  box-shadow: var(--shadow-card) 0px 2px 8px 0px;
   transition: transform 0.35s ease;
 }
 
 .book:hover .img-wrapper {
   transform: translateY(-5px);
-  box-shadow: rgba(99, 99, 99, 0.25) 0px 8px 24px 0px;
+  box-shadow: var(--shadow-card-hover) 0px 8px 24px 0px;
 }
 
 .book:hover img {
@@ -57,7 +57,7 @@
   font-size: 0.9rem;
   font-weight: 600;
   line-height: 1.35;
-  color: #1a1a1a;
+  color: var(--text-heading);
   margin: 0 0 0.2rem;
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -67,7 +67,7 @@
 
 .book p {
   font-size: 0.82rem;
-  color: #7a7a7a;
+  color: var(--text-muted);
   font-style: italic;
   margin: 0 0 0.4rem;
   white-space: nowrap;
@@ -86,12 +86,12 @@
 
 .book .checked,
 .book .fa-star {
-  color: orange;
+  color: var(--star);
   font-size: 0.78rem;
 }
 
 .book .rating-number {
   font-size: 0.8rem;
   font-weight: 500;
-  color: #7a7a7a;
+  color: var(--text-muted);
 }

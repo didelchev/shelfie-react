@@ -7,6 +7,27 @@
         rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 
+    <script>
+      // Apply the theme before first paint so dark mode never flashes white.
+      (function () {
+        var theme = null;
+        try {
+          var saved = localStorage.getItem("theme");
+          if (saved === '"dark"' || saved === '"light"') {
+            theme = JSON.parse(saved);
+          } else if (saved !== null) {
+            localStorage.removeItem("theme");
+          }
+        } catch (e) {
+          // Storage is unavailable: fall back to the system preference.
+        }
+        if (!theme) {
+          theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+
     <title>Shelfie</title>
   </head>
   <body>

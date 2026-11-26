@@ -1,14 +1,14 @@
 /* PAGE WRAPPER */
 
 .profile-page {
-  background: #f5f4f0;
+  background: var(--bg-page-warm);
   min-height: 100vh;
   padding-top: 65px;
 }
 
 /* HERO BANNER */
 .profile-hero {
-  background: linear-gradient(135deg, #4f6b60 0%, #708D81 60%, #a8c4b8 100%);
+  background: linear-gradient(135deg, var(--hero-from) 0%, var(--hero-mid) 60%, var(--hero-to) 100%);
   padding: 3em 2em 4.5em;
   position: relative;
   overflow: hidden;
@@ -113,8 +113,8 @@
 
 /* EDIT FORM */
 .edit-form-wrap {
-  background: #ffffff;
-  border-bottom: 1px solid rgba(112, 141, 129, 0.15);
+  background: var(--surface);
+  border-bottom: 1px solid var(--accent-border);
   padding: 1.5em 2em;
   animation: slideDown 0.2s ease;
 }
@@ -130,23 +130,23 @@
 
 .edit-form-wrap form h4 {
   font-size: 1.1em;
-  color: #4f6b60;
+  color: var(--accent-strong);
   margin: 0 0 0.3em;
 }
 
 .edit-form-wrap input {
   padding: 0.65em 1em;
-  border: 1.5px solid rgba(112, 141, 129, 0.15);
+  border: 1.5px solid var(--input-border-accent);
   border-radius: 10px;
   font-size: 0.95em;
   outline: none;
   transition: border-color 0.22s ease, box-shadow 0.22s ease;
-  background: #fafafa;
+  background: var(--input-bg-soft);
 }
 
 .edit-form-wrap input:focus {
-  border-color: #708D81;
-  box-shadow: 0 0 0 3px rgba(112,141,129,0.15);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--focus-ring);
 }
 
 .edit-actions {
@@ -164,13 +164,13 @@
 }
 
 .edit-actions button[type="submit"] {
-  background: #708D81;
+  background: var(--accent-fill);
   color: #fff;
 }
 
 .edit-actions button[type="button"] {
-  background: #eee;
-  color: #1a1a1a;
+  background: var(--neutral-fill);
+  color: var(--text-heading);
 }
 
 .edit-actions button:hover {
@@ -180,8 +180,8 @@
 /* SHELF FILTER TABS */
 
 .shelf-tabs-bar {
-  background: #ffffff;
-  border-bottom: 1px solid rgba(112, 141, 129, 0.15);
+  background: var(--surface);
+  border-bottom: 1px solid var(--accent-border);
   padding: 0 2em;
   display: flex;
   align-items: center;
@@ -204,7 +204,7 @@
   border: none;
   padding: 1em 1.2em;
   font-size: 0.9em;
-  color: #7a7a7a;
+  color: var(--text-muted);
   cursor: pointer;
   position: relative;
   transition: color 0.22s ease;
@@ -217,18 +217,18 @@
   bottom: 0;
   left: 0; right: 0;
   height: 2.5px;
-  background: #708D81;
+  background: var(--accent);
   border-radius: 2px 2px 0 0;
   transform: scaleX(0);
   transition: transform 0.22s ease;
 }
 
 .shelf-tab:hover {
-  color: #4f6b60;
+  color: var(--accent-strong);
 }
 
 .shelf-tab.active {
-  color: #4f6b60;
+  color: var(--accent-strong);
   font-weight: 500;
 }
 
@@ -240,8 +240,8 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: #f5f4f0;
-  color: #7a7a7a;
+  background: var(--surface-warm);
+  color: var(--text-muted);
   border-radius: 50px;
   font-size: 0.78em;
   padding: 0.1em 0.55em;
@@ -250,8 +250,8 @@
 }
 
 .shelf-tab.active .tab-count {
-  background: rgba(112,141,129,0.15);
-  color: #4f6b60;
+  background: var(--accent-tint-alpha);
+  color: var(--accent-strong);
 }
 
 /* MAIN CONTENT AREA */
@@ -276,7 +276,7 @@
   grid-column: 1 / -1;
   text-align: center;
   padding: 4em 2em;
-  color: #7a7a7a;
+  color: var(--text-muted);
   font-size: 1em;
 }
 
@@ -292,9 +292,9 @@
 .book-item {
   display: flex;
   flex-direction: column;
-  background: #ffffff;
+  background: var(--surface);
   border-radius: 16px;
-  border: 1px solid rgba(112, 141, 129, 0.15);
+  border: 1px solid var(--accent-border);
   overflow: hidden;
   text-decoration: none;
   color: inherit;
@@ -311,7 +311,7 @@
   width: 100%;
   aspect-ratio: 2 / 3;
   overflow: hidden;
-  background: #e8e4dc;
+  background: var(--img-placeholder-warm);
   flex-shrink: 0;
 }
 
@@ -337,7 +337,7 @@
 .book-item .text-content h4 {
   font-size: 0.9em;
   font-weight: 600;
-  color: #1a1a1a;
+  color: var(--text-heading);
   margin: 0;
   white-space: nowrap;
   overflow: hidden;
@@ -346,7 +346,7 @@
 
 .book-item .text-content p {
   font-size: 0.78em;
-  color: #7a7a7a;
+  color: var(--text-muted);
   font-style: italic;
   margin: 0;
   white-space: nowrap;
@@ -366,9 +366,9 @@
   letter-spacing: 0.02em;
 }
 
-.badge-read        { background: rgba(112,141,129,0.15); color: #4f6b60; }
-.badge-currReading { background: rgba(255,180,50,0.15);  color: #b07d00; }
-.badge-toRead      { background: rgba(100,120,200,0.12); color: #3a4faa; }
+.badge-read        { background: var(--accent-tint-alpha); color: var(--accent-strong); }
+.badge-currReading { background: var(--badge-amber-bg);  color: var(--badge-amber); }
+.badge-toRead      { background: var(--badge-blue-bg); color: var(--badge-blue); }
 
 .remove-btn {
   position: absolute;
@@ -405,9 +405,9 @@
 }
 
 .sidebar-card {
-  background: #ffffff;
+  background: var(--surface);
   border-radius: 16px;
-  border: 1px solid rgba(112, 141, 129, 0.15);
+  border: 1px solid var(--accent-border);
   padding: 1.4em;
   box-shadow: 0 2px 16px rgba(0,0,0,0.07);
 }
@@ -415,10 +415,10 @@
 .sidebar-card h4 {
   font-size: 1em;
   font-weight: 600;
-  color: #4f6b60;
+  color: var(--accent-strong);
   margin: 0 0 1.2em;
   padding-bottom: 0.7em;
-  border-bottom: 1px solid rgba(112, 141, 129, 0.15);
+  border-bottom: 1px solid var(--accent-border);
 }
 
 .recommended-books {
@@ -438,7 +438,7 @@
 }
 
 .rec-book:hover {
-  background: #f5f4f0;
+  background: var(--surface-hover);
   transform: none;
 }
 
@@ -463,7 +463,7 @@
 .book-info-rec h5 {
   font-size: 0.85em !important;
   font-weight: 600 !important;
-  color: #1a1a1a !important;
+  color: var(--text-heading) !important;
   margin: 0 !important;
   white-space: nowrap;
   overflow: hidden;
@@ -472,7 +472,7 @@
 
 .book-info-rec h6 {
   font-size: 0.75em !important;
-  color: #7a7a7a !important;
+  color: var(--text-muted) !important;
   font-style: italic !important;
   margin: 0 !important;
   white-space: nowrap;
@@ -485,10 +485,10 @@
   align-items: center;
   gap: 0.3em;
   font-size: 0.78em !important;
-  color: #7a7a7a !important;
+  color: var(--text-muted) !important;
 }
 
-.book-rating .checked { color: #f5a623 !important; }
+.book-rating .checked { color: var(--star-warm) !important; }
 
 /* RESPONSIVE */
 

@@ -11,10 +11,10 @@
   flex: 1 1 260px;
   max-width: 300px;
   height: 900px; 
-  background: #f2f2f2;
+  background: var(--surface-nav);
   padding: 1rem 1.5rem;
   position: sticky;
-  border-right: 1px solid lightgrey;
+  border-right: 1px solid var(--border-divider);
   top: calc(var(--navbar-height, 64px) + 2rem);
 }
 
@@ -26,7 +26,7 @@
 }
 
 .skeleton-box {
-  background-color: #e0e0e0; 
+  background-color: var(--skeleton); 
   border-radius: 4px;
   position: relative; 
   overflow: hidden; 
@@ -43,7 +43,7 @@
   background-image: linear-gradient(
     90deg,
     rgba(255, 255, 255, 0) 0%,
-    rgba(255, 255, 255, 0.5) 20%,
+    var(--skeleton-shine) 20%,
     rgba(255, 255, 255, 0) 40%
   );
   animation: shimmer 1.5s infinite;

@@ -26,7 +26,7 @@
   height: 100vh;
   width: 300px; 
   max-width: 100vw;
-  background-color: #f2f2f2;
+  background-color: var(--surface-nav);
   padding-top: 60px; 
   box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1);
   
@@ -49,7 +49,7 @@
 .menu-panel li {
   display: block;
   padding: 0.5em 1em;
-  border-bottom: 1px solid #ddd;
+  border-bottom: 1px solid var(--border-menu);
 
 }
 
@@ -63,6 +63,7 @@
 /* ------------------ HIDING ON DESKTOP ------------------ */
 
     @media (min-width: 992px) {
+  .burger-menu-container,
   .hamburger-wrapper, 
   .menu-panel {
     display: none;
